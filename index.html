@@ -1,0 +1,1044 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Silver Turku CV</title>
+    <meta
+      name="description"
+      content="Silver Turku. Full-Stack Engineer & Co-Founder. Marketplaces, e-commerce, on-device AI, real-time systems."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --bg: #eef1f0;
+        --paper: #ffffff;
+        --ink: #0f1a17;
+        --ink-soft: #2b3a36;
+        --text: #41504c;
+        --muted: #74837e;
+        --line: #e3e8e6;
+        --accent: #0b6e4f;
+        --accent-ink: #095c41;
+        --accent-soft: #e8f3ee;
+        --accent-edge: #cfe6da;
+
+        --font-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+        --font-body:
+          "IBM Plex Sans", -apple-system, "Segoe UI", Roboto, system-ui,
+          sans-serif;
+        --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: var(--font-body);
+        color: var(--text);
+        background: var(--bg);
+        margin: 0;
+        padding: 32px 20px;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+
+      .resume {
+        max-width: 1280px;
+        margin: 0 auto;
+        background: var(--paper);
+        padding: 44px 48px 40px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        box-shadow: 0 18px 48px -28px rgba(15, 26, 23, 0.35);
+      }
+
+      /* ---------- Masthead ---------- */
+      .masthead {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 28px;
+        flex-wrap: wrap;
+        padding-bottom: 18px;
+        border-bottom: 2px solid var(--ink);
+      }
+      .name {
+        font-family: var(--font-display);
+        font-weight: 700;
+        font-size: 40px;
+        line-height: 1.02;
+        letter-spacing: -0.025em;
+        color: var(--ink);
+        margin: 0;
+      }
+      .role {
+        font-family: var(--font-display);
+        font-weight: 500;
+        font-size: 15px;
+        color: var(--ink-soft);
+        margin: 9px 0 0;
+      }
+      .role .sep {
+        color: var(--line);
+        margin: 0 4px;
+      }
+      .role .cofounder {
+        color: var(--accent);
+        font-weight: 600;
+      }
+      .tagline {
+        font-family: var(--font-mono);
+        font-size: 11px;
+        letter-spacing: 0.01em;
+        color: var(--muted);
+        margin: 10px 0 0;
+      }
+
+      .contacts {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 7px;
+        padding-top: 4px;
+      }
+      .contact {
+        display: flex;
+        align-items: baseline;
+        gap: 8px;
+        font-family: var(--font-mono);
+        font-size: 11px;
+      }
+      .contact .k {
+        color: var(--muted);
+        text-transform: uppercase;
+        font-size: 9px;
+        letter-spacing: 0.12em;
+      }
+      .contact a,
+      .contact .v {
+        color: var(--ink);
+        text-decoration: none;
+      }
+      .contact a:hover {
+        color: var(--accent);
+      }
+
+      /* ---------- Lead summary ---------- */
+      .lead {
+        font-size: 13px;
+        line-height: 1.65;
+        color: var(--ink-soft);
+        margin: 22px 0 4px;
+      }
+      .lead strong {
+        color: var(--ink);
+        font-weight: 600;
+      }
+
+      /* ---------- Layout grid ---------- */
+      .grid {
+        display: grid;
+        grid-template-columns: 232px 1fr;
+        gap: 40px;
+        margin-top: 30px;
+      }
+
+      /* ---------- Section header ---------- */
+      .sec {
+        margin-bottom: 26px;
+      }
+      .sec:last-child {
+        margin-bottom: 0;
+      }
+      .sec-title {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin: 0 0 14px;
+        font-family: var(--font-display);
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--ink);
+      }
+      .sec-title::before {
+        content: "";
+        width: 7px;
+        height: 7px;
+        background: var(--accent);
+        border-radius: 1.5px;
+        flex: none;
+      }
+      .sec-title::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: var(--line);
+      }
+
+      /* ---------- Sidebar ---------- */
+      .skill-group {
+        margin-bottom: 13px;
+      }
+      .skill-group:last-child {
+        margin-bottom: 0;
+      }
+      .skill-label {
+        font-family: var(--font-mono);
+        font-size: 9.5px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--accent-ink);
+        margin: 0 0 3px;
+      }
+      .skill-items {
+        font-size: 11.5px;
+        line-height: 1.5;
+        color: var(--ink-soft);
+        margin: 0;
+      }
+
+      .mini-item {
+        margin-bottom: 12px;
+      }
+      .mini-item:last-child {
+        margin-bottom: 0;
+      }
+      .mini-title {
+        font-weight: 600;
+        color: var(--ink);
+        font-size: 12.5px;
+      }
+      .mini-sub {
+        font-size: 11.5px;
+        color: var(--text);
+      }
+      .mini-date {
+        font-family: var(--font-mono);
+        font-size: 10px;
+        color: var(--muted);
+        margin-top: 1px;
+      }
+      .explore-list {
+        font-size: 11.5px;
+        line-height: 1.7;
+        color: var(--ink-soft);
+        margin: 0;
+      }
+
+      /* ---------- Tags ---------- */
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+        margin-top: 9px;
+      }
+      .tag {
+        font-family: var(--font-mono);
+        font-size: 9.5px;
+        letter-spacing: 0.01em;
+        padding: 2px 7px;
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        color: var(--ink-soft);
+        background: #fff;
+        white-space: nowrap;
+      }
+
+      /* ---------- Ventures (signature) ---------- */
+      .venture {
+        border: 1px solid var(--line);
+        border-left: 3px solid var(--accent);
+        border-radius: 10px;
+        padding: 15px 18px 16px;
+        margin-bottom: 14px;
+        background: linear-gradient(180deg, var(--accent-soft) 0%, #fff 42%);
+      }
+      .venture:last-child {
+        margin-bottom: 0;
+      }
+      .venture-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+      }
+      .venture-head-left {
+        display: flex;
+        align-items: baseline;
+        gap: 9px;
+        flex-wrap: wrap;
+      }
+      .venture-name {
+        font-family: var(--font-display);
+        font-weight: 700;
+        font-size: 18px;
+        letter-spacing: -0.01em;
+        color: var(--ink);
+      }
+      .venture-link,
+      .project-link {
+        font-family: var(--font-mono);
+        font-size: 10.5px;
+        font-weight: 400;
+        letter-spacing: 0;
+        color: var(--accent);
+        text-decoration: none;
+        white-space: nowrap;
+      }
+      .venture-link:hover,
+      .project-link:hover {
+        text-decoration: underline;
+      }
+      .venture-date {
+        font-family: var(--font-mono);
+        font-size: 10px;
+        color: var(--muted);
+        white-space: nowrap;
+      }
+      .venture-meta {
+        font-family: var(--font-mono);
+        font-size: 9.5px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--accent-ink);
+        margin: 4px 0 7px;
+      }
+      .venture-thesis {
+        font-size: 12.5px;
+        font-weight: 600;
+        color: var(--ink);
+        margin: 0 0 5px;
+      }
+      .venture-desc {
+        font-size: 11.5px;
+        line-height: 1.55;
+        color: var(--text);
+        margin: 0;
+      }
+      .venture .tag {
+        background: var(--accent-soft);
+        border-color: var(--accent-edge);
+        color: var(--accent-ink);
+      }
+
+      /* ---------- About ---------- */
+      .about {
+        font-size: 12px;
+        line-height: 1.65;
+        color: var(--text);
+        margin: 0;
+      }
+
+      /* ---------- Projects ---------- */
+      .project-item {
+        margin-bottom: 16px;
+      }
+      .project-item:last-child {
+        margin-bottom: 0;
+      }
+      .project-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .project-name {
+        font-family: var(--font-display);
+        font-weight: 600;
+        font-size: 13.5px;
+        color: var(--ink);
+      }
+      .project-desc {
+        font-size: 11.5px;
+        line-height: 1.55;
+        color: var(--text);
+        margin: 6px 0 0;
+      }
+
+      /* ---------- Experience timeline ---------- */
+      .timeline {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .exp-item {
+        position: relative;
+        padding-left: 22px;
+        padding-bottom: 18px;
+        margin-left: 4px;
+        border-left: 1.5px solid var(--line);
+      }
+      .exp-item:last-child {
+        padding-bottom: 2px;
+      }
+      .exp-item::before {
+        content: "";
+        position: absolute;
+        left: -5.75px;
+        top: 3px;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: #fff;
+        border: 2px solid var(--accent);
+        box-sizing: border-box;
+      }
+      .exp-item:first-child::before {
+        background: var(--accent);
+      }
+      .exp-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .exp-co {
+        font-family: var(--font-display);
+        font-weight: 600;
+        font-size: 13.5px;
+        color: var(--ink);
+      }
+      .exp-date {
+        font-family: var(--font-mono);
+        font-size: 10px;
+        color: var(--muted);
+        white-space: nowrap;
+      }
+      .exp-role {
+        font-size: 11.5px;
+        font-weight: 600;
+        color: var(--accent-ink);
+        margin: 2px 0 5px;
+      }
+      .exp-desc {
+        font-size: 11.5px;
+        line-height: 1.5;
+        color: var(--text);
+        margin: 0;
+      }
+
+      /* ---------- Responsive (screen only) ---------- */
+      @media screen and (max-width: 760px) {
+        body {
+          padding: 16px 10px;
+        }
+        .resume {
+          padding: 28px 22px;
+        }
+        .name {
+          font-size: 32px;
+        }
+        .masthead {
+          flex-direction: column;
+          gap: 16px;
+        }
+        .contacts {
+          align-items: flex-start;
+        }
+        .grid {
+          grid-template-columns: 1fr;
+          gap: 26px;
+        }
+      }
+
+      /* ---------- Print / PDF: one page, two columns kept ---------- */
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+      @media print {
+        body {
+          background: #fff;
+          padding: 0;
+        }
+        /* edge padding baked into the document, so it shows even when the
+           browser's Margins setting is "None" */
+        .resume {
+          max-width: none;
+          margin: 0;
+          padding: 11mm 12mm;
+          border: none;
+          border-radius: 0;
+          box-shadow: none;
+        }
+        a {
+          color: var(--accent-ink);
+        }
+
+        /* keep the sidebar-left / main-right structure.
+           flex (not grid) in print: grid emits phantom blank pages. */
+        .grid {
+          display: flex;
+          align-items: flex-start;
+          gap: 18px;
+          margin-top: 11px;
+        }
+        .sidebar {
+          width: 196px;
+          flex: none;
+        }
+        .main {
+          flex: 1 1 auto;
+          min-width: 0;
+        }
+
+        /* masthead */
+        .masthead {
+          padding-bottom: 8px;
+        }
+        .name {
+          font-size: 24px;
+        }
+        .role {
+          font-size: 10.5px;
+          margin-top: 3px;
+        }
+        .tagline {
+          font-size: 8px;
+          margin-top: 4px;
+        }
+        .contacts {
+          gap: 3px;
+        }
+        .contact {
+          font-size: 8px;
+          gap: 5px;
+        }
+        .contact .k {
+          font-size: 7px;
+        }
+        .lead {
+          font-size: 8.6px;
+          line-height: 1.38;
+          margin: 10px 0 0;
+        }
+
+        /* sections */
+        .sec {
+          margin-bottom: 9px;
+        }
+        .sec-title {
+          font-size: 8px;
+          margin-bottom: 6px;
+        }
+
+        /* sidebar */
+        .skill-group {
+          margin-bottom: 5px;
+        }
+        .skill-label {
+          font-size: 7px;
+          margin-bottom: 1px;
+        }
+        .skill-items {
+          font-size: 8.2px;
+          line-height: 1.32;
+        }
+        .mini-item {
+          margin-bottom: 5px;
+        }
+        .mini-title {
+          font-size: 8.6px;
+        }
+        .mini-sub {
+          font-size: 8.2px;
+        }
+        .mini-date {
+          font-size: 7px;
+        }
+        .explore-list {
+          font-size: 8.2px;
+          line-height: 1.4;
+        }
+
+        /* ventures */
+        .venture {
+          padding: 7px 9px 8px;
+          margin-bottom: 6px;
+          border-radius: 6px;
+        }
+        .venture-name {
+          font-size: 12px;
+        }
+        .venture-link,
+        .venture-date {
+          font-size: 7.5px;
+        }
+        .venture-meta {
+          font-size: 7px;
+          margin: 2px 0 3px;
+        }
+        .venture-thesis {
+          font-size: 8.6px;
+          margin-bottom: 2px;
+        }
+        .venture-desc {
+          font-size: 8.2px;
+          line-height: 1.34;
+        }
+
+        /* tags */
+        .tags {
+          gap: 3px;
+          margin-top: 4px;
+        }
+        .tag {
+          font-size: 7px;
+          padding: 1px 4px;
+          border-radius: 4px;
+        }
+
+        /* about */
+        .about {
+          font-size: 8.2px;
+          line-height: 1.38;
+        }
+
+        /* projects */
+        .project-item {
+          margin-bottom: 7px;
+        }
+        .project-name {
+          font-size: 9.6px;
+        }
+        .project-link {
+          font-size: 7.5px;
+        }
+        .project-desc {
+          font-size: 8.2px;
+          line-height: 1.34;
+          margin-top: 3px;
+        }
+
+        /* experience */
+        .exp-item {
+          padding-left: 14px;
+          padding-bottom: 7px;
+        }
+        .exp-item::before {
+          width: 6.5px;
+          height: 6.5px;
+          top: 2px;
+          left: -4.5px;
+        }
+        .exp-co {
+          font-size: 9.6px;
+        }
+        .exp-date {
+          font-size: 7.5px;
+        }
+        .exp-role {
+          font-size: 8.2px;
+          margin: 1px 0 2px;
+        }
+        .exp-desc {
+          font-size: 8.2px;
+          line-height: 1.32;
+        }
+
+        * {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="resume">
+      <!-- ============ MASTHEAD ============ -->
+      <header class="masthead">
+        <div class="identity">
+          <h1 class="name">Silver Turku</h1>
+          <p class="role">
+            Full-Stack Engineer <span class="sep">/</span>
+            <span class="cofounder">Co-Founder</span>
+          </p>
+          <p class="tagline">
+            Marketplaces · E-commerce · On-device AI · Real-time systems
+          </p>
+        </div>
+        <div class="contacts">
+          <div class="contact">
+            <span class="k">Email</span
+            ><a href="mailto:silverturku@gmail.com">silverturku@gmail.com</a>
+          </div>
+          <div class="contact">
+            <span class="k">GitHub</span
+            ><a href="https://github.com/itsSilver" target="_blank" rel="noopener noreferrer">github.com/itsSilver</a>
+          </div>
+          <div class="contact">
+            <span class="k">Phone</span
+            ><a href="tel:+355692075668">+355 69 207 5668</a>
+          </div>
+          <div class="contact">
+            <span class="k">Location</span
+            ><span class="v">Tirana, Albania</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- ============ LEAD SUMMARY ============ -->
+      <p class="lead">
+        Full-stack engineer and co-founder. I've spent close to ten years
+        building e-commerce sites, marketplaces, and mobile apps, and on most of
+        them I handled both the frontend and the backend myself. These days my
+        work is mostly TypeScript (<strong>Bun, Hono, Nuxt, Drizzle, and
+        Postgres</strong>), and lately I've been going deeper into native Swift
+        and on-device AI. Right now I'm co-founding and running two products:
+        <strong>Halo</strong>, a privacy-first AI app for the Mac, and
+        <strong>Thrift</strong>, a second-hand fashion marketplace for iOS,
+        Android, and the web. I like taking a product the whole way, from the
+        database and API out to the apps, payments, and deployment.
+      </p>
+
+      <!-- ============ MAIN GRID ============ -->
+      <div class="grid">
+        <!-- ---------- SIDEBAR ---------- -->
+        <aside class="sidebar">
+          <section class="sec">
+            <h2 class="sec-title">Skills</h2>
+
+            <div class="skill-group">
+              <p class="skill-label">Languages</p>
+              <p class="skill-items">
+                TypeScript · JavaScript · Swift 6 · SQL · HTML/CSS
+              </p>
+            </div>
+            <div class="skill-group">
+              <p class="skill-label">Web Frontend</p>
+              <p class="skill-items">
+                Vue 3 / Nuxt 4 · React / Next.js · Tailwind CSS · Nuxt UI ·
+                Pinia
+              </p>
+            </div>
+            <div class="skill-group">
+              <p class="skill-label">Mobile &amp; Native</p>
+              <p class="skill-items">
+                React Native (Expo) · NativeWind · Zustand · SwiftUI (iOS &amp;
+                macOS)
+              </p>
+            </div>
+            <div class="skill-group">
+              <p class="skill-label">Backend &amp; APIs</p>
+              <p class="skill-items">
+                Node.js · NestJS · Bun · Hono · OpenAPI-typed REST · WebSockets
+                · SSE
+              </p>
+            </div>
+            <div class="skill-group">
+              <p class="skill-label">Data</p>
+              <p class="skill-items">
+                PostgreSQL · MongoDB · Redis · Drizzle ORM · SQLite / sqlite-vec
+                · MySQL
+              </p>
+            </div>
+            <div class="skill-group">
+              <p class="skill-label">Cloud &amp; DevOps</p>
+              <p class="skill-items">
+                GCP (Cloud Run, Pub/Sub) · Cloudflare (Workers, Pages, R2, D1) ·
+                AWS S3 · Docker · GitHub Actions · EAS
+              </p>
+            </div>
+            <div class="skill-group">
+              <p class="skill-label">Payments &amp; Auth</p>
+              <p class="skill-items">
+                Stripe · Apple Pay · OAuth (Google/Apple) · JWT · OTP
+              </p>
+            </div>
+            <div class="skill-group">
+              <p class="skill-label">AI &amp; On-device ML</p>
+              <p class="skill-items">
+                On-device LLMs (llama.cpp / Metal) · RAG &amp; vector search ·
+                Core ML · Apple Vision · MCP
+              </p>
+            </div>
+            <div class="skill-group">
+              <p class="skill-label">Quality &amp; Tooling</p>
+              <p class="skill-items">
+                Biome · ESLint · Vitest · Jest · Zod · BullMQ · Sentry · PostHog
+              </p>
+            </div>
+          </section>
+
+          <section class="sec">
+            <h2 class="sec-title">Education</h2>
+            <div class="mini-item">
+              <div class="mini-title">Faculty of Natural Sciences</div>
+              <div class="mini-sub">Developer (Programming)</div>
+              <div class="mini-date">2013 – 2016</div>
+            </div>
+          </section>
+
+          <section class="sec">
+            <h2 class="sec-title">Currently Exploring</h2>
+            <p class="explore-list">
+              On-device ML &amp; model evaluation<br />
+              AI agent architectures &amp; MCP<br />
+              Native Apple platforms (Swift 6)
+            </p>
+          </section>
+        </aside>
+
+        <!-- ---------- MAIN COLUMN ---------- -->
+        <main class="main">
+          <!-- ===== VENTURES (right before About) ===== -->
+          <section class="sec">
+            <h2 class="sec-title">Ventures · Co-Founder &amp; Owner</h2>
+
+            <article class="venture">
+              <div class="venture-head">
+                <span class="venture-head-left">
+                  <span class="venture-name">Halo</span>
+                  <a
+                    class="venture-link"
+                    href="https://heyhalo.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >heyhalo.app</a
+                  >
+                </span>
+                <span class="venture-date">2026 – Present</span>
+              </div>
+              <div class="venture-meta">
+                Co-Founder, Owner &amp; Engineer · macOS · On-device AI
+              </div>
+              <p class="venture-thesis">
+                A privacy-first AI companion for the Mac. Everything runs
+                on-device.
+              </p>
+              <p class="venture-desc">
+                Halo watches your active screen, transcribes your calls and
+                meetings, and quietly builds a private memory of what you've seen
+                and heard. You can ask it questions or let it nudge you with the
+                occasional suggestion, and all of it stays on your Mac. It runs a
+                quantized LLM (Liquid LFM2.5-8B) through llama.cpp on Apple's
+                Metal and Neural Engine, does its own RAG over a local SQLite and
+                sqlite-vec store, and can take actions through an agentic tool
+                loop built on the Model Context Protocol. I built it as a
+                14-package Swift 6 / SwiftUI monorepo, with a small Cloudflare
+                Workers backend handling licensing and zero-knowledge
+                (AES-256-GCM) sync, and notarized, signed auto-updates.
+              </p>
+              <div class="tags">
+                <span class="tag">Swift 6</span>
+                <span class="tag">SwiftUI</span>
+                <span class="tag">On-device LLM</span>
+                <span class="tag">llama.cpp / Metal</span>
+                <span class="tag">Core ML</span>
+                <span class="tag">Apple Vision</span>
+                <span class="tag">sqlite-vec / RAG</span>
+                <span class="tag">MCP</span>
+                <span class="tag">Cloudflare Workers</span>
+                <span class="tag">Hono</span>
+                <span class="tag">Stripe</span>
+              </div>
+            </article>
+
+            <article class="venture">
+              <div class="venture-head">
+                <span class="venture-head-left">
+                  <span class="venture-name">Thrift</span>
+                  <a
+                    class="venture-link"
+                    href="https://thrift.al"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >thrift.al</a
+                  >
+                </span>
+                <span class="venture-date">2025 – Present</span>
+              </div>
+              <div class="venture-meta">
+                Co-Founder, Owner &amp; Engineer · iOS · Android · Web · API
+              </div>
+              <p class="venture-thesis">
+                A second-hand fashion marketplace for Albania, with mobile and
+                web apps on a real-time backend.
+              </p>
+              <p class="venture-desc">
+                I built Thrift across three apps: a React Native (Expo) app for
+                iOS and Android, a Nuxt 4 web app on Cloudflare Pages, and a Bun
+                and Hono API. One OpenAPI spec ties them together and generates
+                the typed clients, so the apps and the backend never drift apart.
+                It has real-time chat and offers over WebSockets, live
+                notifications over SSE, Google and Apple sign-in, Stripe payments
+                with an in-app wallet and seller payouts, nearby search on a map,
+                and direct image uploads to S3/R2. Underneath it runs on Postgres
+                with Drizzle, Redis for caching, and BullMQ for background jobs.
+              </p>
+              <div class="tags">
+                <span class="tag">TypeScript</span>
+                <span class="tag">Bun</span>
+                <span class="tag">Hono</span>
+                <span class="tag">Nuxt 4</span>
+                <span class="tag">React Native (Expo)</span>
+                <span class="tag">Drizzle ORM</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Redis</span>
+                <span class="tag">BullMQ</span>
+                <span class="tag">Stripe</span>
+                <span class="tag">Cloudflare</span>
+                <span class="tag">WebSockets</span>
+                <span class="tag">OpenAPI</span>
+              </div>
+            </article>
+          </section>
+
+          <!-- ===== ABOUT ===== -->
+          <section class="sec">
+            <h2 class="sec-title">About</h2>
+            <p class="about">
+              I'm a developer based in Tirana, Albania, and I've been building
+              things for the web for close to ten years. I started out in design
+              and CMS work, got pulled into JavaScript and then TypeScript, and
+              never really looked back. Lately I split my time between running my
+              own products and the deeper native and AI work I'd always wanted an
+              excuse to do. I've shipped plenty on my own and plenty inside
+              teams, and I'm happy either way. Mostly I just like building things
+              that people actually end up using.
+            </p>
+          </section>
+
+          <!-- ===== SELECTED PROJECTS ===== -->
+          <section class="sec">
+            <h2 class="sec-title">Selected Projects</h2>
+
+            <div class="project-item">
+              <div class="project-head">
+                <span class="project-name">staff.al</span>
+                <div class="tags">
+                  <span class="tag">React Native</span>
+                  <span class="tag">Node.js</span>
+                  <span class="tag">MongoDB</span>
+                  <span class="tag">Cross-platform</span>
+                </div>
+              </div>
+              <p class="project-desc">
+                A React Native app for staff scheduling, backed by a Node.js
+                API. It handles shifts in real time, lets staff message each
+                other, flags scheduling conflicts on its own, and runs on both
+                iOS and Android.
+              </p>
+            </div>
+
+            <div class="project-item">
+              <div class="project-head">
+                <span class="project-name"
+                  >ReserveBar
+                  <a
+                    class="project-link"
+                    href="https://www.reservebar.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >reservebar.com</a
+                  ></span
+                >
+                <div class="tags">
+                  <span class="tag">Next.js</span>
+                  <span class="tag">NestJS</span>
+                  <span class="tag">MongoDB</span>
+                  <span class="tag">GCP</span>
+                  <span class="tag">Stripe</span>
+                </div>
+              </div>
+              <p class="project-desc">
+                A premium spirits e-commerce platform that runs storefronts for
+                several retail brands. The storefronts and internal dashboards
+                are Next.js and React, the services are NestJS on Google Cloud,
+                payments run through Stripe, and orders are fulfilled in real
+                time across a network of retailers.
+              </p>
+            </div>
+          </section>
+
+          <!-- ===== EXPERIENCE ===== -->
+          <section class="sec">
+            <h2 class="sec-title">Experience</h2>
+            <ul class="timeline">
+              <li class="exp-item">
+                <div class="exp-head">
+                  <span class="exp-co">ReserveBar (Liquid Commerce)</span>
+                  <span class="exp-date">2022 – Present</span>
+                </div>
+                <p class="exp-role">Full-Stack JavaScript Developer</p>
+                <p class="exp-desc">
+                  I help build and maintain a premium spirits e-commerce
+                  platform that serves several retail brands. On the backend I
+                  work on NestJS microservices with MongoDB on Google Cloud
+                  (Cloud Run, Pub/Sub, Cloud Storage). On the frontend I build
+                  customer storefronts and internal dashboards with Next.js,
+                  React, Tailwind, and Radix UI. Day to day I'm in Stripe
+                  payments, inventory across the different retailers, and the
+                  real-time order-fulfillment flow, on a high-traffic platform
+                  we keep at around 99.9% uptime.
+                </p>
+              </li>
+              <li class="exp-item">
+                <div class="exp-head">
+                  <span class="exp-co">Landmark Technologies</span>
+                  <span class="exp-date">11/2021 – 2022</span>
+                </div>
+                <p class="exp-role">Full-Stack JavaScript Developer</p>
+                <p class="exp-desc">
+                  Full-stack work with Vue.js and Node.js across a mix of client
+                  projects and internal tools.
+                </p>
+              </li>
+              <li class="exp-item">
+                <div class="exp-head">
+                  <span class="exp-co">Pagus Group</span>
+                  <span class="exp-date">2020 – 11/2021</span>
+                </div>
+                <p class="exp-role">JavaScript Developer</p>
+                <p class="exp-desc">
+                  Frontend developer on a small team. I owned the Vue.js side
+                  while the backend team handled the Laravel REST APIs, and
+                  together we shipped custom closed-source projects for clients.
+                </p>
+              </li>
+              <li class="exp-item">
+                <div class="exp-head">
+                  <span class="exp-co">Freelance (Upwork)</span>
+                  <span class="exp-date">2019 – 2020</span>
+                </div>
+                <p class="exp-role">Web Developer</p>
+                <p class="exp-desc">
+                  Spent close to a year working remotely for a US company,
+                  mostly on CMS platforms. This is where I started picking up
+                  JavaScript frameworks like Vue.js.
+                </p>
+              </li>
+              <li class="exp-item">
+                <div class="exp-head">
+                  <span class="exp-co">Evolve Studio</span>
+                  <span class="exp-date">2017 – 2019</span>
+                </div>
+                <p class="exp-role">CMS Developer</p>
+                <p class="exp-desc">
+                  My first developer job. I started in WordPress, customizing
+                  and building themes (one of which we sold on Envato Market),
+                  and later picked up PrestaShop, Drupal, and Magento to build
+                  all kinds of client sites.
+                </p>
+              </li>
+            </ul>
+          </section>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
