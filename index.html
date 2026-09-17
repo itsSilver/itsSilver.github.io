@@ -56,7 +56,7 @@
       }
 
       .resume {
-        max-width: 1280px;
+        max-width: 1336px;
         margin: 0 auto;
         background: var(--paper);
         padding: 44px 48px 40px;
@@ -318,6 +318,12 @@
         color: var(--accent-ink);
         margin: 4px 0 7px;
       }
+      .sec-note {
+        font-size: 11.5px;
+        line-height: 1.5;
+        color: var(--ink-soft);
+        margin: -4px 0 14px;
+      }
       .venture-thesis {
         font-size: 12.5px;
         font-weight: 600;
@@ -433,6 +439,9 @@
         color: var(--text);
         margin: 0;
       }
+      .exp-desc + .exp-desc {
+        margin-top: 7px;
+      }
 
       /* ---------- Responsive (screen only) ---------- */
       @media screen and (max-width: 760px) {
@@ -473,7 +482,7 @@
         .resume {
           max-width: none;
           margin: 0;
-          padding: 11mm 12mm;
+          padding: 6mm 8mm;
           border: none;
           border-radius: 0;
           box-shadow: none;
@@ -487,8 +496,8 @@
         .grid {
           display: flex;
           align-items: flex-start;
-          gap: 18px;
-          margin-top: 11px;
+          gap: 15px;
+          margin-top: 9px;
         }
         .sidebar {
           width: 196px;
@@ -501,7 +510,7 @@
 
         /* masthead */
         .masthead {
-          padding-bottom: 8px;
+          padding-bottom: 6px;
         }
         .name {
           font-size: 24px;
@@ -526,17 +535,22 @@
         }
         .lead {
           font-size: 8.6px;
-          line-height: 1.38;
-          margin: 10px 0 0;
+          line-height: 1.3;
+          margin: 7px 0 0;
         }
 
         /* sections */
         .sec {
-          margin-bottom: 9px;
+          margin-bottom: 6px;
         }
         .sec-title {
           font-size: 8px;
-          margin-bottom: 6px;
+          margin-bottom: 5px;
+        }
+        .sec-note {
+          font-size: 8.2px;
+          line-height: 1.34;
+          margin: -2px 0 5px;
         }
 
         /* sidebar */
@@ -570,8 +584,8 @@
 
         /* ventures */
         .venture {
-          padding: 7px 9px 8px;
-          margin-bottom: 6px;
+          padding: 5px 8px 5px;
+          margin-bottom: 4px;
           border-radius: 6px;
         }
         .venture-name {
@@ -591,13 +605,13 @@
         }
         .venture-desc {
           font-size: 8.2px;
-          line-height: 1.34;
+          line-height: 1.28;
         }
 
         /* tags */
         .tags {
           gap: 3px;
-          margin-top: 4px;
+          margin-top: 2px;
         }
         .tag {
           font-size: 7px;
@@ -608,12 +622,12 @@
         /* about */
         .about {
           font-size: 8.2px;
-          line-height: 1.38;
+          line-height: 1.28;
         }
 
         /* projects */
         .project-item {
-          margin-bottom: 7px;
+          margin-bottom: 4px;
         }
         .project-name {
           font-size: 9.6px;
@@ -623,14 +637,14 @@
         }
         .project-desc {
           font-size: 8.2px;
-          line-height: 1.34;
-          margin-top: 3px;
+          line-height: 1.28;
+          margin-top: 2px;
         }
 
         /* experience */
         .exp-item {
           padding-left: 14px;
-          padding-bottom: 7px;
+          padding-bottom: 3px;
         }
         .exp-item::before {
           width: 6.5px;
@@ -650,7 +664,10 @@
         }
         .exp-desc {
           font-size: 8.2px;
-          line-height: 1.32;
+          line-height: 1.28;
+        }
+        .exp-desc + .exp-desc {
+          margin-top: 4px;
         }
 
         * {
@@ -686,7 +703,7 @@
           </div>
           <div class="contact">
             <span class="k">Phone</span
-            ><a href="tel:+355692075668">+355 69 207 5668</a>
+            ><a href="tel:+355696065628">+355 69 606 5628</a>
           </div>
           <div class="contact">
             <span class="k">Location</span
@@ -719,7 +736,7 @@
             <div class="skill-group">
               <p class="skill-label">Languages</p>
               <p class="skill-items">
-                TypeScript · JavaScript · Swift 6 · SQL · HTML/CSS
+                TypeScript · JavaScript · Swift 6 · Python · SQL · HTML/CSS
               </p>
             </div>
             <div class="skill-group">
@@ -739,22 +756,23 @@
             <div class="skill-group">
               <p class="skill-label">Backend &amp; APIs</p>
               <p class="skill-items">
-                Node.js · NestJS · Bun · Hono · OpenAPI-typed REST · WebSockets
-                · SSE
+                Node.js · NestJS · Django · Bun · Hono · OpenAPI-typed REST ·
+                WebSockets · SSE · Temporal · BullMQ
               </p>
             </div>
             <div class="skill-group">
               <p class="skill-label">Data</p>
               <p class="skill-items">
-                PostgreSQL · MongoDB · Redis · Drizzle ORM · SQLite / sqlite-vec
-                · MySQL
+                PostgreSQL · MongoDB · MySQL · Redis · Drizzle ORM · Kysely ·
+                SQLite / GRDB · Cloud Spanner · BigQuery
               </p>
             </div>
             <div class="skill-group">
               <p class="skill-label">Cloud &amp; DevOps</p>
               <p class="skill-items">
-                GCP (Cloud Run, Pub/Sub) · Cloudflare (Workers, Pages, R2, D1) ·
-                AWS S3 · Docker · GitHub Actions · EAS
+                GCP (Cloud Run, GKE, Pub/Sub, Cloud Build) · Cloudflare
+                (Workers, Pages, R2, D1) · AWS S3 · Docker · Pulumi · GitHub
+                Actions · EAS
               </p>
             </div>
             <div class="skill-group">
@@ -773,7 +791,8 @@
             <div class="skill-group">
               <p class="skill-label">Quality &amp; Tooling</p>
               <p class="skill-items">
-                Biome · ESLint · Vitest · Jest · Zod · BullMQ · Sentry · PostHog
+                Biome · ESLint · Vitest · Jest · Playwright · Zod · Sentry ·
+                PostHog
               </p>
             </div>
           </section>
@@ -828,14 +847,16 @@
                 Halo watches your active screen, transcribes your calls and
                 meetings, and quietly builds a private memory of what you've seen
                 and heard. You can ask it questions or let it nudge you with the
-                occasional suggestion, and all of it stays on your Mac. It runs a
-                quantized LLM (Liquid LFM2.5-8B) through llama.cpp on Apple's
-                Metal and Neural Engine, does its own RAG over a local SQLite and
-                sqlite-vec store, and can take actions through an agentic tool
-                loop built on the Model Context Protocol. I built it as a
-                14-package Swift 6 / SwiftUI monorepo, with a small Cloudflare
-                Workers backend handling licensing and zero-knowledge
-                (AES-256-GCM) sync, and notarized, signed auto-updates.
+                occasional suggestion, and all of it stays on your Mac. It runs
+                quantized GGUF models through llama.cpp on Apple's Metal and
+                Neural Engine, with swappable tiers picked to fit the machine
+                (Qwen3-4B by default, heavier local models on capable hardware),
+                does its own RAG over a local SQLite store with on-device
+                embeddings, and can take actions through an agentic tool loop
+                built on the Model Context Protocol. I built it as a 17-package
+                Swift 6 / SwiftUI monorepo, with a small Cloudflare Workers
+                backend handling licensing and zero-knowledge (AES-256-GCM) sync,
+                and notarized, signed auto-updates.
               </p>
               <div class="tags">
                 <span class="tag">Swift 6</span>
@@ -844,7 +865,7 @@
                 <span class="tag">llama.cpp / Metal</span>
                 <span class="tag">Core ML</span>
                 <span class="tag">Apple Vision</span>
-                <span class="tag">sqlite-vec / RAG</span>
+                <span class="tag">RAG / Embeddings</span>
                 <span class="tag">MCP</span>
                 <span class="tag">Cloudflare Workers</span>
                 <span class="tag">Hono</span>
@@ -935,7 +956,12 @@
                 A React Native app for staff scheduling, backed by a Node.js
                 API. It handles shifts in real time, lets staff message each
                 other, flags scheduling conflicts on its own, and runs on both
-                iOS and Android.
+                iOS and Android. I worked directly with the client and their
+                business side rather than picking up predefined engineering
+                tickets: understanding the actual business problem, discussing
+                and clarifying the requirements, translating them into the
+                implementation, building it, and shipping it to production on a
+                weekly release cadence.
               </p>
             </div>
 
@@ -956,6 +982,7 @@
                   <span class="tag">NestJS</span>
                   <span class="tag">MongoDB</span>
                   <span class="tag">GCP</span>
+                  <span class="tag">Temporal</span>
                   <span class="tag">Stripe</span>
                 </div>
               </div>
@@ -976,19 +1003,31 @@
               <li class="exp-item">
                 <div class="exp-head">
                   <span class="exp-co">ReserveBar (Liquid Commerce)</span>
-                  <span class="exp-date">2022 – Present</span>
+                  <span class="exp-date">2022 – 06/2026</span>
                 </div>
                 <p class="exp-role">Full-Stack JavaScript Developer</p>
                 <p class="exp-desc">
-                  I help build and maintain a premium spirits e-commerce
+                  I helped build and maintain a premium spirits e-commerce
                   platform that serves several retail brands. On the backend I
-                  work on NestJS microservices with MongoDB on Google Cloud
-                  (Cloud Run, Pub/Sub, Cloud Storage). On the frontend I build
-                  customer storefronts and internal dashboards with Next.js,
-                  React, Tailwind, and Radix UI. Day to day I'm in Stripe
-                  payments, inventory across the different retailers, and the
-                  real-time order-fulfillment flow, on a high-traffic platform
-                  we keep at around 99.9% uptime.
+                  worked on NestJS microservices with MongoDB, Postgres, and
+                  Cloud Spanner on Google Cloud (Cloud Run, GKE, Pub/Sub, Cloud
+                  Storage), with Temporal running the long-lived order and
+                  fulfillment workflows. That order workflow is a durable state
+                  machine that coordinates fraud checks, inventory, payments,
+                  tax, refunds, and fulfillment, and my part of it was mostly
+                  making the financial steps safe to resume and retry, plus the
+                  recovery paths for orders that got stuck. I also wrote the
+                  heavier relational queries across orders, order items,
+                  retailers, and partners, like working out remaining stock per
+                  retailer in real time, together with the indexes and schema
+                  migrations they needed. The rest of my time went to Pulumi for
+                  the infrastructure, customer storefronts and internal
+                  dashboards in Next.js, React, Tailwind, and Radix UI with
+                  Playwright end-to-end tests, Stripe payments, third-party
+                  integrations (ShipStation, GoPuff, DoorDash, Avalara),
+                  inventory across the different retailers, and the real-time
+                  order-fulfillment flow, on a high-traffic platform we kept at
+                  around 99.9% uptime.
                 </p>
               </li>
               <li class="exp-item">
@@ -1012,6 +1051,24 @@
                   Frontend developer on a small team. I owned the Vue.js side
                   while the backend team handled the Laravel REST APIs, and
                   together we shipped custom closed-source projects for clients.
+                </p>
+              </li>
+              <li class="exp-item">
+                <div class="exp-head">
+                  <span class="exp-co">Confidential Italian Company</span>
+                  <span class="exp-date">2020 – 2021</span>
+                </div>
+                <p class="exp-role">Freelance Full-Stack Developer</p>
+                <p class="exp-desc">
+                  I took ownership of delivering an internal CRM and support
+                  application, built with Django and PostgreSQL. It had
+                  authenticated users and role-based permissions: technical
+                  users could reach customer tickets, look through the ticket
+                  information and the images attached to it, and provide
+                  solutions and updates on them. Authentication ran on Django's
+                  built-in auth system. Over the year it ran I was in direct
+                  contact with the client, translating their requests into the
+                  backend and frontend work.
                 </p>
               </li>
               <li class="exp-item">
